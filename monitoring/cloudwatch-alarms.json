@@ -1,0 +1,5 @@
+{
+  "Alarms": [
+    {"Name": "HighCPU", "Metric": "CPUUtilization", "Threshold": 80}
+  ]
+}
